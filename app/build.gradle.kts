@@ -50,6 +50,13 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     testImplementation(libs.junit)
+
+    // Testovacie kniznice pre coroutines a Flow.
+    // kotlinx-coroutines-test = runTest + TestDispatcher na deterministicke testy
+    // turbine = pohodlne testovanie StateFlow / Flow (cakanie na konkretne hodnoty)
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.8.1")
+    testImplementation("app.cash.turbine:turbine:1.1.0")
+
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
